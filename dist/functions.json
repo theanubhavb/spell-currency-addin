@@ -1,0 +1,80 @@
+{
+    "allowCustomDataForDataTypeAny": true,
+    "functions": [
+        {
+            "description": "Converts a number to currency words.\nWithout currency code: \"One Thousand Two Hundred Thirty Four And 56/100\"\nWith currency code:    \"One Thousand Two Hundred Thirty Four Rupees And Fifty Six Paise\"",
+            "id": "CY",
+            "name": "CY",
+            "parameters": [
+                {
+                    "description": "The amount to convert",
+                    "name": "amount",
+                    "type": "number"
+                },
+                {
+                    "description": "Optional ISO code e.g. NPR, USD, EUR",
+                    "name": "currencyCode",
+                    "optional": true,
+                    "type": "string"
+                }
+            ],
+            "result": {
+                "type": "string"
+            }
+        },
+        {
+            "description": "Converts a number to plain words.\nDecimal part spelled out: 1234.56 → \"One Thousand Two Hundred Thirty Four And Fifty Six\"\nInteger only:             1234    → \"One Thousand Two Hundred Thirty Four\"",
+            "id": "NO",
+            "name": "NO",
+            "parameters": [
+                {
+                    "description": "The number to convert",
+                    "name": "number",
+                    "type": "number"
+                }
+            ],
+            "result": {
+                "type": "string"
+            }
+        },
+        {
+            "description": "Converts a number to Nepali local format in English (Lakh/Crore system).\ne.g. 111234.56 → \"One Lakh Eleven Thousand Two Hundred Thirty Four And Fifty Six Paise\"",
+            "id": "NOLOCAL",
+            "name": "NOLOCAL",
+            "parameters": [
+                {
+                    "description": "The number to convert (max 15 digits)",
+                    "name": "num",
+                    "type": "number"
+                }
+            ],
+            "result": {
+                "type": "string"
+            }
+        },
+        {
+            "description": "Converts a number to Nepali Devanagari script with Rupees label.\ne.g. 100000 → \"एक लाख रुपैयाँ\"",
+            "id": "NOLOCALU",
+            "name": "NOLOCALU",
+            "parameters": [
+                {
+                    "description": "The number to convert (max 15 digits)",
+                    "name": "num",
+                    "type": "number"
+                }
+            ],
+            "result": {
+                "type": "string"
+            }
+        },
+        {
+            "description": "Returns all supported ISO currency codes.",
+            "id": "CYCODES",
+            "name": "CYCODES",
+            "parameters": [],
+            "result": {
+                "type": "string"
+            }
+        }
+    ]
+}
